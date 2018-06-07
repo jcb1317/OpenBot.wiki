@@ -1,4 +1,6 @@
-Welcome to the OpenBot wiki!
+# Welcome to the OpenBot wiki!
 
-You can find documentation here!
+### API Documentation:
+* [`openbot.Bot`](https://github.com/jcb1317/OpenBot/wiki/Bot/)
+* [`openbot.Plugin`](https://github.com/jcb1317/OpenBot/wiki/Plugin/)
 
